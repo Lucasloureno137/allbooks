@@ -21,3 +21,4 @@ jobs:
     - run: npm install
       working-directory: ./allbooks-aula-01
     - run: npm test
+      working-directory: ./allbooks-aula-01
